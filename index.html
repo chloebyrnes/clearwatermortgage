@@ -49,8 +49,10 @@
     .photo + .shore { display: none; }
 
     .loans { background: var(--shallow); padding-block: clamp(2.5rem, 5vw, 4rem); }
+    .loans .sub { font-size: 1.1875rem; margin-top: .75rem; }
     .loans dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4rem; margin: 1.5rem 0 0; }
     .loans dl div { padding-block: 1.1rem; border-top: 1px solid #9cc7d8; }
+    .loans dl div:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .loans dt { font-weight: 700; font-size: 1.1875rem; color: var(--deep); }
     .loans dd { margin: .15rem 0 0; }
 
@@ -116,7 +118,8 @@
 
     <section class="loans">
       <div class="wrap">
-        <h2>Loans we can help you with</h2>
+        <h2>Let's find the exact right loan for you</h2>
+        <p class="sub">Getting approved starts with matching your situation to the best program from day one.</p>
         <dl>
           <div><dt>Conventional</dt><dd>Home loans that are not backed by a government agency.</dd></div>
           <div><dt>FHA</dt><dd>Loans insured by the Federal Housing Administration.</dd></div>
@@ -124,6 +127,7 @@
           <div><dt>Jumbo</dt><dd>For loan amounts above the conforming loan limit.</dd></div>
           <div><dt>Private loans</dt><dd>Funded by private lenders instead of a bank.</dd></div>
           <div><dt>Reverse mortgages</dt><dd>For older homeowners who want to borrow against their home equity.</dd></div>
+          <div><dt>Loans outside of the box</dt><dd>Flexible options for self-employed borrowers, investors, and unique situations.</dd></div>
         </dl>
       </div>
     </section>
