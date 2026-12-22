@@ -60,7 +60,7 @@
       return '<button type="button" class="am-wide" data-option="' + o[0] + '" aria-pressed="false">' + o[1] + '</button>';
     }).join('') +
     '<button type="button" class="am-wide" data-reset>Reset</button>' +
-    '<a href="disclosures.html#accessibility">Accessibility statement</a></div>';
+    '<a href="accessibility-statement.html">Accessibility statement</a></div>';
   document.body.appendChild(box);
 
   var toggle = box.querySelector('.am-open');
