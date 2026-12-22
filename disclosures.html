@@ -26,6 +26,8 @@
     p { margin: 0; }
     a { color: inherit; }
     a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+    .skip { position: absolute; left: 1rem; top: -4rem; z-index: 10; padding: .75rem 1.25rem; background: var(--deep); color: var(--white); font-weight: 700; }
+    .skip:focus { top: 1rem; }
     .wrap { width: min(1280px, 100% - 2.5rem); margin-inline: auto; }
 
     .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.25rem; }
@@ -90,12 +92,13 @@
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to main content</a>
   <header class="wrap top">
     <a class="brand" href="/"><img src="images/logo.png" alt="Clearwater Mortgage" onerror="this.remove()"><span>Clearwater Mortgage</span></a>
     <a class="top-phone" href="tel:+17272592900">727-259-2900</a>
   </header>
 
-  <main class="wrap doc">
+  <main id="main" class="wrap doc">
     <h1>Important Disclosures</h1>
 
     <section>
@@ -136,12 +139,14 @@
       </div>
     </section>
 
-    <section>
+    <section id="accessibility">
       <h2>Clearwater Mortgage Accessibility Statement</h2>
       <div>
         <p>Updated: December 22, 2026</p>
         <h3>General</h3>
         <p>clearwatermortgage.com strives to ensure that its services are accessible to people with disabilities, with the strong belief that every person has the right to live with dignity, equality, comfort and independence.</p>
+        <h3>Enabling the Accessibility Menu</h3>
+        <p>The clearwatermortgage.com accessibility menu can be opened by clicking the accessibility menu icon that appears in the bottom left corner of the page. From there you can change the text size, contrast, spacing and font, or highlight links.</p>
         <h3>Disclaimer</h3>
         <p>clearwatermortgage.com continues its efforts to constantly improve the accessibility of its site and services in the belief that it is our collective moral obligation to allow seamless, accessible and unhindered use also for those of us with disabilities.</p>
         <p>Despite our efforts to make all pages and content on clearwatermortgage.com fully accessible, some content may not have yet been fully adapted to the strictest accessibility standards. This may be a result of not having found or identified the most appropriate technological solution.</p>
@@ -159,11 +164,11 @@
       <div class="cols">
         <p><strong>Clearwater Mortgage, LLC</strong><br>Sandy Chinchar, Owner<br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">Company NMLS# 921372</a> | <a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/290298" class="id">MLO NMLS# 290298</a></p>
         <p>823 Court St<br>Clearwater, FL 33756<br><a href="tel:+17272592900">727-259-2900</a><br><a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a></p>
-        <p><a href="disclosures.html">Read important disclosures</a><br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">View our NMLS filings</a></p>
+        <p><a href="disclosures.html">Read important disclosures</a><br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">View our NMLS filings</a><br><a href="disclosures.html#accessibility">Accessibility statement</a></p>
         <p class="housing"><img src="images/equal-housing.png" alt="Equal Housing Opportunity" onerror="this.remove()"><span>Equal Housing Opportunity</span></p>
       </div>
     </div>
   </footer>
-  <script src="https://cdn.userway.org/widget.js" data-account="KtYuHpj6hl"></script>
+  <script src="accessibility.js"></script>
 </body>
 </html>
