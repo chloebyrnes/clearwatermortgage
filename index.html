@@ -26,11 +26,11 @@
     p { margin: 0; }
     a { color: inherit; }
     a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
-    .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
+    .wrap { width: min(1280px, 100% - 2.5rem); margin-inline: auto; }
 
     .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.25rem; }
     .brand { text-decoration: none; color: var(--deep); }
-    .brand img { display: block; height: 64px; width: auto; }
+    .brand img { display: block; height: 76px; width: auto; }
     .brand img + span { display: none; }
     .brand span { font: 400 1.5rem/1.2 Marcellus, Georgia, serif; }
     .top-phone { font-weight: 700; color: var(--blue); text-decoration: none; }
@@ -56,16 +56,17 @@
 
     .sandy { display: flex; align-items: flex-end; gap: clamp(2rem, 6vw, 5rem); padding-top: clamp(2.5rem, 5vw, 4rem); }
     .sandy > div { padding-bottom: clamp(3rem, 7vw, 5rem); }
-    .sandy img { display: block; width: min(340px, 40%); height: auto; flex: none; }
+    .sandy img { display: block; width: min(400px, 40%); height: auto; flex: none; }
     .sandy .role { font-weight: 700; color: var(--blue); margin-top: .5rem; }
     .sandy .bio { margin-top: 1rem; max-width: 58ch; }
     .contact { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .4rem; }
     .contact a { color: var(--blue); font-weight: 700; }
 
-    footer { background: var(--deep); color: #dcecf3; padding-block: 2.5rem; font-size: .9375rem; }
-    footer .cols { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 3rem; }
-    footer strong { color: var(--white); font-size: 1.0625rem; }
-    .housing img { display: block; height: 72px; width: auto; }
+    footer { background: var(--deep); color: #dcecf3; padding-block: 3rem; font-size: 1.0625rem; }
+    footer .cols { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 2rem; }
+    footer strong { color: var(--white); font-size: 1.1875rem; }
+    .id { white-space: nowrap; }
+    .housing img { display: block; height: 112px; width: auto; }
     .housing img + span { display: none; }
 
     @media (max-width: 700px) {
@@ -87,7 +88,7 @@
   <main>
     <section class="wrap hero">
       <h1>Personal service for your home loan in Clearwater</h1>
-      <p>Buying a home, refinancing a mortgage, or cashing out your home equity is a big commitment. We'll treat you with respect and help you find the right mortgage for you.</p>
+      <p>Whether you are buying a home, refinancing a mortgage, or cashing out your home equity, we will give you the personal service you deserve.</p>
       <div class="actions">
         <a class="btn btn-main" href="https://921372.my1003app.com/290298/register">Apply now</a>
         <a class="btn" href="tel:+17272592900">Call Sandy</a>
@@ -131,8 +132,9 @@
       <img src="images/headshot.jpg" alt="Sandy Chinchar" onerror="this.remove()">
       <div>
         <h2>Sandy Chinchar</h2>
-        <p class="role">Clearwater Mortgage Owner<br>Company NMLS# 921372 | MLO NMLS# 290298</p>
-        <p class="bio">You will be treated with respect and get the personal service you deserve. Buying a home, refinancing a mortgage or cashing out your home equity is a big commitment, so here is ours to you: we will help you understand what you qualify for, guide you through the application and look for the mortgage that fits you best.</p>
+        <p class="role">Clearwater Mortgage Owner<br>Company NMLS# 921372 | <span class="id">MLO NMLS# 290298</span></p>
+        <p class="bio">We will treat you with respect and give you the personal service you deserve. We understand the big commitment you are making in buying a home, refinancing a mortgage, or cashing out your home equity. So we make a commitment to you: we will help you qualify, apply and find the ideal mortgage for you.</p>
+        <p class="bio">Call us today or send an email.</p>
         <ul class="contact">
           <li><a href="tel:+17272592900">727-259-2900</a></li>
           <li><a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a></li>
@@ -148,7 +150,7 @@
   <footer>
     <div class="wrap">
       <div class="cols">
-        <p><strong>Clearwater Mortgage, LLC</strong><br>Sandy Chinchar, Owner<br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">Company NMLS# 921372</a> | <a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/290298">MLO NMLS# 290298</a></p>
+        <p><strong>Clearwater Mortgage, LLC</strong><br>Sandy Chinchar, Owner<br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">Company NMLS# 921372</a> | <a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/290298" class="id">MLO NMLS# 290298</a></p>
         <p>823 Court St<br>Clearwater, FL 33756<br><a href="tel:+17272592900">727-259-2900</a><br><a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a></p>
         <p><a href="disclosures.html">Read important disclosures</a><br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">View our NMLS filings</a></p>
         <p class="housing"><img src="images/equal-housing.png" alt="Equal Housing Opportunity" onerror="this.remove()"><span>Equal Housing Opportunity</span></p>

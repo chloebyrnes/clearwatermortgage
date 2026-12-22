@@ -26,11 +26,11 @@
     p { margin: 0; }
     a { color: inherit; }
     a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
-    .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
+    .wrap { width: min(1280px, 100% - 2.5rem); margin-inline: auto; }
 
     .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.25rem; }
     .brand { text-decoration: none; color: var(--deep); }
-    .brand img { display: block; height: 64px; width: auto; }
+    .brand img { display: block; height: 76px; width: auto; }
     .brand img + span { display: none; }
     .brand span { font: 400 1.5rem/1.2 Marcellus, Georgia, serif; }
     .top-phone { font-weight: 700; color: var(--blue); text-decoration: none; }
@@ -62,15 +62,16 @@
     .contact { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .4rem; }
     .contact a { color: var(--blue); font-weight: 700; }
 
-    footer { background: var(--deep); color: #dcecf3; padding-block: 2.5rem; font-size: .9375rem; }
-    footer .cols { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 3rem; }
-    footer strong { color: var(--white); font-size: 1.0625rem; }
-    .housing img { display: block; height: 72px; width: auto; }
+    footer { background: var(--deep); color: #dcecf3; padding-block: 3rem; font-size: 1.0625rem; }
+    footer .cols { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 2rem; }
+    footer strong { color: var(--white); font-size: 1.1875rem; }
+    .id { white-space: nowrap; }
+    .housing img { display: block; height: 112px; width: auto; }
     .housing img + span { display: none; }
 
     .doc { padding-block: clamp(1.5rem, 5vw, 3.5rem) clamp(3rem, 7vw, 5rem); }
-    .doc > * { max-width: 72ch; }
-    .doc h2 { margin-top: 3rem; }
+    .doc { max-width: 960px; }
+    .doc section { margin-top: 2.5rem; padding-top: 2.5rem; border-top: 1px solid #9cc7d8; }
     .doc h3 { margin: 1.75rem 0 0; font-size: 1.125rem; color: var(--deep); }
     .doc p, .doc ul { margin: 1rem 0 0; }
     .doc ul { padding-left: 1.25rem; }
@@ -84,6 +85,7 @@
       .sandy img { width: min(300px, 80%); }
       .actions .btn { flex: 1 1 100%; text-align: center; }
       .brand img { height: 46px; }
+      .doc section { margin-top: 2rem; padding-top: 2rem; }
     }
   </style>
 </head>
@@ -94,50 +96,68 @@
   </header>
 
   <main class="wrap doc">
-    <h1>Important disclosures</h1>
+    <h1>Important Disclosures</h1>
 
-    <h2>Privacy policy</h2>
-    <p>Your privacy is very important to us. Accordingly, we have developed this Policy in order for you to understand how we collect, use, communicate and disclose and make use of personal information. Before or at the time of collecting personal information, we will identify the purposes for which information is being collected.</p>
-    <ul>
-      <li>We will collect and use personal information solely with the objective of fulfilling those purposes specified by us and for other compatible purposes, unless we obtain the consent of the individual concerned or as required by law.</li>
-      <li>We will only retain personal information as long as necessary for the fulfillment of those purposes.</li>
-      <li>We will collect personal information by lawful and fair means and, where appropriate, with the knowledge or consent of the individual concerned.</li>
-      <li>Personal data should be relevant to the purposes for which it is to be used, and, to the extent necessary for those purposes, should be accurate, complete, and up-to-date.</li>
-      <li>We will protect personal information by reasonable security safeguards against loss or theft, as well as unauthorized access, disclosure, copying, use or modification.</li>
-      <li>We will make readily available to customers information about our policies and practices relating to the management of personal information.</li>
-    </ul>
-    <p>We are committed to conducting our business in accordance with these principles in order to ensure that the confidentiality of personal information is protected and maintained.</p>
-    <p>This short outline included important aspects of our privacy policy. To review our entire privacy policy, email us at <a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a>.</p>
+    <section>
+      <h2>Clearwater Mortgage Privacy Policy</h2>
+      <div>
+        <p>Your privacy is very important to us. Accordingly, we have developed this Policy in order for you to understand how we collect, use, communicate and disclose and make use of personal information. Before or at the time of collecting personal information, we will identify the purposes for which information is being collected.</p>
+        <ul>
+          <li>We will collect and use personal information solely with the objective of fulfilling those purposes specified by us and for other compatible purposes, unless we obtain the consent of the individual concerned or as required by law.</li>
+          <li>We will only retain personal information as long as necessary for the fulfillment of those purposes.</li>
+          <li>We will collect personal information by lawful and fair means and, where appropriate, with the knowledge or consent of the individual concerned.</li>
+          <li>Personal data should be relevant to the purposes for which it is to be used, and, to the extent necessary for those purposes, should be accurate, complete, and up-to-date.</li>
+          <li>We will protect personal information by reasonable security safeguards against loss or theft, as well as unauthorized access, disclosure, copying, use or modification.</li>
+          <li>We will make readily available to customers information about our policies and practices relating to the management of personal information.</li>
+        </ul>
+        <p>We are committed to conducting our business in accordance with these principles in order to ensure that the confidentiality of personal information is protected and maintained.</p>
+        <p>This short outline included important aspects of our privacy policy. To review our entire privacy policy, email us at <a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a>.</p>
+      </div>
+    </section>
 
-    <h2>Customer complaint policy</h2>
-    <p>It is the policy of our company to respond to customer complaints, disputes and issues immediately, to take each complaint seriously, to investigate each complaint however small it is, immediately, and to take remedial actions swiftly.</p>
-    <p>As soon as a complaint is received, it is documented and is logged into a special log. The complaint is sent to the Customer Complaint Officer or his designate, in order to take action.</p>
-    <p>All complaints and records of complaints are kept in a special complaints binder along with all the Customer Complaint Officer's Quality Control Files and other written policies so employees can easily access them and use them to provide better customer service. Reports on complaints are reviewed during the Customer Complaint Officer's meetings with our Board. We are focused on providing financial products and services to all customers in compliance with all Federal and State regulatory policies including but not limited to consumer protection, fair lending and civil rights laws. For more information, contact us at <a href="tel:+17272592900">727-259-2900</a>.</p>
+    <section>
+      <h2>Clearwater Mortgage Customer Complaint Policy</h2>
+      <div>
+        <p>It is the policy of our company to respond to customer complaints, disputes and issues immediately, to take each complaint seriously, to investigate each complaint however small it is – immediately and to take remedial actions swiftly.</p>
+        <p>As soon as a complaint is received, it is documented and is logged into a special log. The complaint is sent to the Customer Complaint Officer or his designate, in order to take action.</p>
+        <p>All complaints and records of complaints are kept in a special complaints binder along with all the Customer Complaint Officer's Quality Control Files and other written policies so employees can easily access them and use them to provide better customer service. Reports on complaints are reviewed during the Customer Complaint Officer's meetings with our Board. We are focused on providing financial products and services to all customers in compliance with all Federal and State regulatory policies including but not limited to consumer protection, fair lending and civil rights laws. For more information, contact us at <a href="tel:+17272592900">727-259-2900</a>.</p>
+      </div>
+    </section>
 
-    <h2>Government disclaimers</h2>
-    <p>These materials are not from HUD, FHA, the USDA, or the VA. These materials were not approved by any government agency. They are independent of any government agency. We are not in any way affiliated with any organization listed or referenced within this website, including HUD/FHA/USDA/VA. The inclusion of various education, information, web links, or materials are not an endorsement of the Sender or any of its employees or business partners.</p>
-    <ul>
-      <li>For information directly from HUD/FHA, visit <a href="https://www.hud.gov">hud.gov</a></li>
-      <li>For information directly from the VA, visit <a href="https://www.benefits.va.gov/homeloans/">benefits.va.gov/homeloans</a></li>
-      <li>For information directly from the USDA, visit <a href="https://www.rd.usda.gov">rd.usda.gov</a></li>
-    </ul>
+    <section>
+      <h2>Clearwater Mortgage Government Disclaimers</h2>
+      <div>
+        <p>These materials are not from HUD, FHA, the USDA, or the VA. These materials were not approved by any government agency. They are independent of any government agency. We are not in any way affiliated with any organization listed or referenced within this website, including HUD/FHA/USDA/VA. The inclusion of various education, information, web links, or materials are not an endorsement of the Sender or any of its employees or business partners.</p>
+        <ul>
+          <li>For information directly from HUD/FHA, visit <a href="https://www.hud.gov">hud.gov</a></li>
+          <li>For information directly from the VA, visit <a href="https://www.benefits.va.gov/homeloans/">benefits.va.gov/homeloans</a></li>
+          <li>For information directly from the USDA, visit <a href="https://www.rd.usda.gov">rd.usda.gov</a></li>
+        </ul>
+      </div>
+    </section>
 
-    <h2>Accessibility statement</h2>
-    <p>Updated: December 22, 2026</p>
-    <h3>General</h3>
-    <p>clearwatermortgage.com strives to ensure that its services are accessible to people with disabilities, with the strong belief that every person has the right to live with dignity, equality, comfort and independence.</p>
-    <h3>Disclaimer</h3>
-    <p>clearwatermortgage.com continues its efforts to constantly improve the accessibility of its site and services in the belief that it is our collective moral obligation to allow seamless, accessible and unhindered use also for those of us with disabilities.</p>
-    <p>Despite our efforts to make all pages and content on clearwatermortgage.com fully accessible, some content may not have yet been fully adapted to the strictest accessibility standards. This may be a result of not having found or identified the most appropriate technological solution.</p>
-    <h3>Here for you</h3>
-    <p>If you are experiencing difficulty with any content on clearwatermortgage.com or require assistance with any part of our site, please contact us during normal business hours and we will be happy to assist.</p>
-    <p>Email: <a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a><br>Phone: <a href="tel:+17272592900">727-259-2900</a></p>
+    <section>
+      <h2>Clearwater Mortgage Accessibility Statement</h2>
+      <div>
+        <p>Updated: December 22, 2026</p>
+        <h3>General</h3>
+        <p>clearwatermortgage.com strives to ensure that its services are accessible to people with disabilities, with the strong belief that every person has the right to live with dignity, equality, comfort and independence.</p>
+        <h3>Disclaimer</h3>
+        <p>clearwatermortgage.com continues its efforts to constantly improve the accessibility of its site and services in the belief that it is our collective moral obligation to allow seamless, accessible and unhindered use also for those of us with disabilities.</p>
+        <p>Despite our efforts to make all pages and content on clearwatermortgage.com fully accessible, some content may not have yet been fully adapted to the strictest accessibility standards. This may be a result of not having found or identified the most appropriate technological solution.</p>
+        <h3>Here For You</h3>
+        <p>If you are experiencing difficulty with any content on clearwatermortgage.com or require assistance with any part of our site, please contact us during normal business hours as detailed below and we will be happy to assist.</p>
+        <h3>Contact Us</h3>
+        <p>If you wish to report an accessibility issue, have any questions or need assistance, please contact clearwatermortgage.com Customer Support as follows:</p>
+        <p>Email: <a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a><br>Phone: <a href="tel:+17272592900">727-259-2900</a></p>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="wrap">
       <div class="cols">
-        <p><strong>Clearwater Mortgage, LLC</strong><br>Sandy Chinchar, Owner<br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">Company NMLS# 921372</a> | <a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/290298">MLO NMLS# 290298</a></p>
+        <p><strong>Clearwater Mortgage, LLC</strong><br>Sandy Chinchar, Owner<br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">Company NMLS# 921372</a> | <a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/290298" class="id">MLO NMLS# 290298</a></p>
         <p>823 Court St<br>Clearwater, FL 33756<br><a href="tel:+17272592900">727-259-2900</a><br><a href="mailto:sandy@clearwatermortgage.com">sandy@clearwatermortgage.com</a></p>
         <p><a href="disclosures.html">Read important disclosures</a><br><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/921372">View our NMLS filings</a></p>
         <p class="housing"><img src="images/equal-housing.png" alt="Equal Housing Opportunity" onerror="this.remove()"><span>Equal Housing Opportunity</span></p>
